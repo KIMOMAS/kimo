@@ -1,0 +1,19 @@
+{
+  "name": "فزعة السودان",
+  "short_name": "فزعة",
+  "description": "منصة للمساعدة الإنسانية والتبرع والتطوع ومتابعة التسليمات في السودان",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f6f4",
+  "theme_color": "#12372a",
+  "icons": [
+    {
+      "src": "/app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

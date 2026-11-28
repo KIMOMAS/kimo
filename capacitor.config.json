@@ -1,0 +1,8 @@
+{
+  "appId": "sd.fazaa.app",
+  "appName": "فزعة السودان",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
